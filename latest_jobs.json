@@ -1,6 +1,14 @@
 {
-  "updated_utc": "2026-12-01T11:59:48.919836+00:00",
+  "updated_utc": "2026-12-02T10:42:48.887367+00:00",
   "jobs": [
+    {
+      "company": "Qualcomm",
+      "role": "Software Engineer - Software Engineering"
+    },
+    {
+      "company": "ByteDance",
+      "role": "Software Engineer Graduate - Infrastructure Distributed Storage"
+    },
     {
       "company": "TikTok",
       "role": "Data Scientist Graduate - Product"
@@ -32,14 +40,6 @@
     {
       "company": "SpaceX",
       "role": "New Graduate Engineer - Electrical"
-    },
-    {
-      "company": "Tesla",
-      "role": "Data Collection Operator - Optimus"
-    },
-    {
-      "company": "Apple",
-      "role": "Engineer New Grad - Evolve - An Apple Services Rotation Program"
     }
   ]
 }
