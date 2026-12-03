@@ -1,6 +1,14 @@
 {
-  "updated_utc": "2026-12-02T10:42:48.887367+00:00",
+  "updated_utc": "2026-12-03T12:56:40.038005+00:00",
   "jobs": [
+    {
+      "company": "Apple",
+      "role": "Engineering Lab Technician"
+    },
+    {
+      "company": "TikTok",
+      "role": "AI Data Strategy Program Manager Graduate - AI Data Service and Operations"
+    },
     {
       "company": "Qualcomm",
       "role": "Software Engineer - Software Engineering"
@@ -8,6 +16,18 @@
     {
       "company": "ByteDance",
       "role": "Software Engineer Graduate - Infrastructure Distributed Storage"
+    },
+    {
+      "company": "Adobe",
+      "role": "Machine Learning Engineer New Grad"
+    },
+    {
+      "company": "Adobe",
+      "role": "Research Scientist/Engineer New Grad"
+    },
+    {
+      "company": "Adobe",
+      "role": "Research Scientist/Engineer New Grad"
     },
     {
       "company": "TikTok",
@@ -18,28 +38,8 @@
       "role": "Engineering Technician - Sensors"
     },
     {
-      "company": "Apple",
-      "role": "Systems Software Engineer"
-    },
-    {
       "company": "Amazon",
       "role": "Software Developer Engineer"
-    },
-    {
-      "company": "NVIDIA",
-      "role": "Optical Package Test Engineer New Grad"
-    },
-    {
-      "company": "Qualcomm",
-      "role": "Microprocessor Silicon Validation and Optimization Engineer - ASICS Engineering"
-    },
-    {
-      "company": "TikTok",
-      "role": "Backend Software Engineer - Data Lifecycle Management"
-    },
-    {
-      "company": "SpaceX",
-      "role": "New Graduate Engineer - Electrical"
     }
   ]
 }
