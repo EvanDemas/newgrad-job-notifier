@@ -1,13 +1,25 @@
 {
-  "updated_utc": "2026-12-03T12:56:40.038005+00:00",
+  "updated_utc": "2026-12-04T08:15:51.790761+00:00",
   "jobs": [
+    {
+      "company": "Qualcomm",
+      "role": "Engineer \u2013 Reliability - Reliability Development Engineering"
+    },
+    {
+      "company": "Microsoft",
+      "role": "Physical Design Engineer - CAD"
+    },
     {
       "company": "Apple",
       "role": "Engineering Lab Technician"
     },
     {
-      "company": "TikTok",
-      "role": "AI Data Strategy Program Manager Graduate - AI Data Service and Operations"
+      "company": "NVIDIA",
+      "role": "AI and Quant Devtech Engineer New Grad"
+    },
+    {
+      "company": "NVIDIA",
+      "role": "Developer Technology Engineer - Compute Compression and Data Processing"
     },
     {
       "company": "Qualcomm",
@@ -28,18 +40,6 @@
     {
       "company": "Adobe",
       "role": "Research Scientist/Engineer New Grad"
-    },
-    {
-      "company": "TikTok",
-      "role": "Data Scientist Graduate - Product"
-    },
-    {
-      "company": "Tesla",
-      "role": "Engineering Technician - Sensors"
-    },
-    {
-      "company": "Amazon",
-      "role": "Software Developer Engineer"
     }
   ]
 }
