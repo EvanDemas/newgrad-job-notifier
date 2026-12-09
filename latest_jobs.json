@@ -1,6 +1,18 @@
 {
-  "updated_utc": "2026-12-09T07:04:24.146467+00:00",
+  "updated_utc": "2026-12-09T22:21:31.449796+00:00",
   "jobs": [
+    {
+      "company": "ByteDance",
+      "role": "Software Engineer Graduate - GPU Resource Efficiency"
+    },
+    {
+      "company": "Salesforce",
+      "role": "AI Builder New Grad - Emerging Talent"
+    },
+    {
+      "company": "Salesforce",
+      "role": "AI Builder New Grad - Emerging Talent"
+    },
     {
       "company": "ByteDance",
       "role": "Research Scientist New Grad - Multiple Teams"
@@ -26,20 +38,8 @@
       "role": "Full Stack Software Engineer - Components - Software Tools"
     },
     {
-      "company": "Adobe",
-      "role": "Research Scientist New Grad"
-    },
-    {
       "company": "Amazon",
       "role": "Software Development Engineer - AWS Neuron Graph Compiler"
-    },
-    {
-      "company": "Snap",
-      "role": "Embedded Software Engineer - Camera - Level 3"
-    },
-    {
-      "company": "Qualcomm",
-      "role": "Engineer \u2013 Reliability - Reliability Development Engineering"
     }
   ]
 }
