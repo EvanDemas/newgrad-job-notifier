@@ -1,6 +1,18 @@
 {
-  "updated_utc": "2026-12-08T22:31:33.503992+00:00",
+  "updated_utc": "2026-12-09T07:04:24.146467+00:00",
   "jobs": [
+    {
+      "company": "ByteDance",
+      "role": "Research Scientist New Grad - Multiple Teams"
+    },
+    {
+      "company": "Amazon",
+      "role": "ASIC Engineer"
+    },
+    {
+      "company": "Amazon",
+      "role": "Hardware Development Engineer LEO \u2013 Early Career"
+    },
     {
       "company": "Intel",
       "role": "Design Verification Engineer"
@@ -28,18 +40,6 @@
     {
       "company": "Qualcomm",
       "role": "Engineer \u2013 Reliability - Reliability Development Engineering"
-    },
-    {
-      "company": "Microsoft",
-      "role": "Physical Design Engineer - CAD"
-    },
-    {
-      "company": "Apple",
-      "role": "Engineering Lab Technician"
-    },
-    {
-      "company": "NVIDIA",
-      "role": "AI and Quant Devtech Engineer New Grad"
     }
   ]
 }
