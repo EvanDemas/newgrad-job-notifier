@@ -1,6 +1,14 @@
 {
-  "updated_utc": "2026-12-09T22:21:31.449796+00:00",
+  "updated_utc": "2026-12-10T10:36:23.337659+00:00",
   "jobs": [
+    {
+      "company": "Amazon",
+      "role": "Forward Deployed Engineer - AWS SDE Early Career"
+    },
+    {
+      "company": "Qualcomm",
+      "role": "Machine Learning Engineer - Model Optimization & Quantization - Machine Learning Engineering"
+    },
     {
       "company": "ByteDance",
       "role": "Software Engineer Graduate - GPU Resource Efficiency"
@@ -12,6 +20,10 @@
     {
       "company": "Salesforce",
       "role": "AI Builder New Grad - Emerging Talent"
+    },
+    {
+      "company": "NVIDIA",
+      "role": "Deep Learning Computer Architect New Grad"
     },
     {
       "company": "ByteDance",
@@ -28,18 +40,6 @@
     {
       "company": "Intel",
       "role": "Design Verification Engineer"
-    },
-    {
-      "company": "Qualcomm",
-      "role": "Engineering Technician"
-    },
-    {
-      "company": "SpaceX",
-      "role": "Full Stack Software Engineer - Components - Software Tools"
-    },
-    {
-      "company": "Amazon",
-      "role": "Software Development Engineer - AWS Neuron Graph Compiler"
     }
   ]
 }
