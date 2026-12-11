@@ -1,13 +1,33 @@
 {
-  "updated_utc": "2026-12-10T10:36:23.337659+00:00",
+  "updated_utc": "2026-12-11T03:51:16.541517+00:00",
   "jobs": [
     {
-      "company": "Amazon",
-      "role": "Forward Deployed Engineer - AWS SDE Early Career"
+      "company": "Tesla",
+      "role": "Camera Technician"
+    },
+    {
+      "company": "Roblox",
+      "role": "Data Scientist PhD Early Career - Economy"
+    },
+    {
+      "company": "Apple",
+      "role": "AR/VR Applications Engineer - VisionOS Spatial Media - Vision Products Software"
     },
     {
       "company": "Qualcomm",
-      "role": "Machine Learning Engineer - Model Optimization & Quantization - Machine Learning Engineering"
+      "role": "Next-Gen High-Speed HBM - LPDDR Memory Controller ASIC Digital Design Engineer - ASIC Engineering"
+    },
+    {
+      "company": "Qualcomm",
+      "role": "IPS Hardware Support Engineering Technician"
+    },
+    {
+      "company": "NVIDIA",
+      "role": "Research Scientist New Grad - Advanced Packaging"
+    },
+    {
+      "company": "Amazon",
+      "role": "Forward Deployed Engineer - AWS SDE Early Career"
     },
     {
       "company": "ByteDance",
@@ -20,26 +40,6 @@
     {
       "company": "Salesforce",
       "role": "AI Builder New Grad - Emerging Talent"
-    },
-    {
-      "company": "NVIDIA",
-      "role": "Deep Learning Computer Architect New Grad"
-    },
-    {
-      "company": "ByteDance",
-      "role": "Research Scientist New Grad - Multiple Teams"
-    },
-    {
-      "company": "Amazon",
-      "role": "ASIC Engineer"
-    },
-    {
-      "company": "Amazon",
-      "role": "Hardware Development Engineer LEO \u2013 Early Career"
-    },
-    {
-      "company": "Intel",
-      "role": "Design Verification Engineer"
     }
   ]
 }
