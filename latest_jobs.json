@@ -1,6 +1,22 @@
 {
-  "updated_utc": "2026-12-11T20:19:59.388278+00:00",
+  "updated_utc": "2026-12-12T10:38:53.935510+00:00",
   "jobs": [
+    {
+      "company": "Apple",
+      "role": "Silicon Prototyping Engineer"
+    },
+    {
+      "company": "Apple",
+      "role": "Wireless SOC Design Verification Engineer"
+    },
+    {
+      "company": "ByteDance",
+      "role": "Research Scientist Graduate - AI-Native Database Systems"
+    },
+    {
+      "company": "SpaceX",
+      "role": "Software Engineer New Grad - Software"
+    },
     {
       "company": "Tesla",
       "role": "Camera Technician"
@@ -14,32 +30,16 @@
       "role": "AR/VR Applications Engineer - VisionOS Spatial Media - Vision Products Software"
     },
     {
+      "company": "Intel",
+      "role": "Physical Design Engineer"
+    },
+    {
+      "company": "Snap",
+      "role": "Software Engineer 3 - Augmented Reality"
+    },
+    {
       "company": "Qualcomm",
       "role": "Next-Gen High-Speed HBM - LPDDR Memory Controller ASIC Digital Design Engineer - ASIC Engineering"
-    },
-    {
-      "company": "Qualcomm",
-      "role": "IPS Hardware Support Engineering Technician"
-    },
-    {
-      "company": "NVIDIA",
-      "role": "Research Scientist New Grad - Advanced Packaging"
-    },
-    {
-      "company": "Amazon",
-      "role": "Forward Deployed Engineer - AWS SDE Early Career"
-    },
-    {
-      "company": "ByteDance",
-      "role": "Software Engineer Graduate - GPU Resource Efficiency"
-    },
-    {
-      "company": "Salesforce",
-      "role": "AI Builder New Grad - Emerging Talent"
-    },
-    {
-      "company": "Salesforce",
-      "role": "AI Builder New Grad - Emerging Talent"
     }
   ]
 }
