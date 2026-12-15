@@ -1,6 +1,18 @@
 {
-  "updated_utc": "2026-12-14T06:33:25.157910+00:00",
+  "updated_utc": "2026-12-15T02:37:34.504527+00:00",
   "jobs": [
+    {
+      "company": "Qualcomm",
+      "role": "ASIC Engineer - ASIC Engineering"
+    },
+    {
+      "company": "Qualcomm",
+      "role": "Engineer \u2013 Modem Technologies - Modem Technologies Software"
+    },
+    {
+      "company": "Google",
+      "role": "Research Engineer - Polaris"
+    },
     {
       "company": "Apple",
       "role": "Silicon Prototyping Engineer"
@@ -28,18 +40,6 @@
     {
       "company": "Apple",
       "role": "AR/VR Applications Engineer - VisionOS Spatial Media - Vision Products Software"
-    },
-    {
-      "company": "Intel",
-      "role": "Physical Design Engineer"
-    },
-    {
-      "company": "Snap",
-      "role": "Software Engineer 3 - Augmented Reality"
-    },
-    {
-      "company": "Qualcomm",
-      "role": "Next-Gen High-Speed HBM - LPDDR Memory Controller ASIC Digital Design Engineer - ASIC Engineering"
     }
   ]
 }
