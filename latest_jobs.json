@@ -1,6 +1,14 @@
 {
-  "updated_utc": "2026-12-15T02:37:34.504527+00:00",
+  "updated_utc": "2026-12-15T22:09:51.169453+00:00",
   "jobs": [
+    {
+      "company": "AMD",
+      "role": "SoC Emulation & Prototyping Engineer"
+    },
+    {
+      "company": "Adobe",
+      "role": "2027 University Graduate - Research Scientist/Engineer"
+    },
     {
       "company": "Qualcomm",
       "role": "ASIC Engineer - ASIC Engineering"
@@ -32,14 +40,6 @@
     {
       "company": "Tesla",
       "role": "Camera Technician"
-    },
-    {
-      "company": "Roblox",
-      "role": "Data Scientist PhD Early Career - Economy"
-    },
-    {
-      "company": "Apple",
-      "role": "AR/VR Applications Engineer - VisionOS Spatial Media - Vision Products Software"
     }
   ]
 }
