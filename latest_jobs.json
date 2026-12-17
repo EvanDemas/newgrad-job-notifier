@@ -1,6 +1,10 @@
 {
-  "updated_utc": "2026-12-17T07:17:54.257900+00:00",
+  "updated_utc": "2026-12-17T14:29:05.289642+00:00",
   "jobs": [
+    {
+      "company": "TikTok",
+      "role": "Research Engineer Graduate - Privacy Innovation Lab"
+    },
     {
       "company": "Apple",
       "role": "AI/ML Resident - Machine Learning Research"
@@ -36,10 +40,6 @@
     {
       "company": "SpaceX",
       "role": "Full Stack Software Engineer (CI/CD) - CI/CD"
-    },
-    {
-      "company": "AMD",
-      "role": "SoC Emulation & Prototyping Engineer"
     }
   ]
 }
