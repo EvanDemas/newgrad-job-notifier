@@ -1,9 +1,17 @@
 {
-  "updated_utc": "2026-12-16T19:44:18.636011+00:00",
+  "updated_utc": "2026-12-17T01:07:40.245067+00:00",
   "jobs": [
+    {
+      "company": "Meta",
+      "role": "ASIC Engineer - Performance Architecture and Modeling"
+    },
     {
       "company": "Amazon",
       "role": "Applied Scientist"
+    },
+    {
+      "company": "NVIDIA",
+      "role": "Research Scientist - LLM and Foundation Model"
     },
     {
       "company": "Roblox",
@@ -32,14 +40,6 @@
     {
       "company": "Qualcomm",
       "role": "ASIC Engineer - ASIC Engineering"
-    },
-    {
-      "company": "Qualcomm",
-      "role": "Engineer \u2013 Modem Technologies - Modem Technologies Software"
-    },
-    {
-      "company": "Google",
-      "role": "Research Engineer - Polaris"
     }
   ]
 }
