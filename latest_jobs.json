@@ -1,5 +1,5 @@
 {
-  "updated_utc": "2026-12-17T14:29:05.289642+00:00",
+  "updated_utc": "2026-12-17T19:15:19.806902+00:00",
   "jobs": [
     {
       "company": "TikTok",
@@ -26,6 +26,10 @@
       "role": "Research Scientist - LLM and Foundation Model"
     },
     {
+      "company": "Adobe",
+      "role": "Research Scientist New Grad"
+    },
+    {
       "company": "Roblox",
       "role": "Software Engineer \u2013 Early Career"
     },
@@ -36,10 +40,6 @@
     {
       "company": "Roblox",
       "role": "Machine Learning Engineer \u2013 Early Career"
-    },
-    {
-      "company": "SpaceX",
-      "role": "Full Stack Software Engineer (CI/CD) - CI/CD"
     }
   ]
 }
