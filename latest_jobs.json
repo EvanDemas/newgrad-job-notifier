@@ -1,6 +1,14 @@
 {
-  "updated_utc": "2026-12-18T01:57:23.141910+00:00",
+  "updated_utc": "2026-12-18T07:59:40.244515+00:00",
   "jobs": [
+    {
+      "company": "NVIDIA",
+      "role": "Developer Technology Engineer New Grad - AI"
+    },
+    {
+      "company": "Good Apple",
+      "role": "Data Analyst"
+    },
     {
       "company": "Amazon",
       "role": "Formal Verification Engineer"
@@ -32,14 +40,6 @@
     {
       "company": "NVIDIA",
       "role": "Research Scientist - LLM and Foundation Model"
-    },
-    {
-      "company": "Adobe",
-      "role": "Research Scientist New Grad"
-    },
-    {
-      "company": "Roblox",
-      "role": "Software Engineer \u2013 Early Career"
     }
   ]
 }
