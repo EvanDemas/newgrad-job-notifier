@@ -1,6 +1,10 @@
 {
-  "updated_utc": "2026-12-19T01:59:44.261511+00:00",
+  "updated_utc": "2026-12-19T07:44:53.138894+00:00",
   "jobs": [
+    {
+      "company": "Apple",
+      "role": "Systems Software Engineer"
+    },
     {
       "company": "Amazon",
       "role": "Software Development Engineer"
@@ -36,10 +40,6 @@
     {
       "company": "Apple",
       "role": "AI and Machine Learning Resident - Siri Speech"
-    },
-    {
-      "company": "Meta",
-      "role": "ASIC Engineer - Performance Architecture and Modeling"
     }
   ]
 }
