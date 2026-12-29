@@ -1,6 +1,14 @@
 {
-  "updated_utc": "2026-12-28T22:43:51.910249+00:00",
+  "updated_utc": "2026-12-29T04:25:48.866274+00:00",
   "jobs": [
+    {
+      "company": "SpaceX",
+      "role": "Embedded Software Engineer - Wireless, Starlink"
+    },
+    {
+      "company": "NVIDIA",
+      "role": "AI Research Scientist New Grad"
+    },
     {
       "company": "IBM",
       "role": "Associate Data Engineer - AI & Analytics"
@@ -32,14 +40,6 @@
     {
       "company": "IBM",
       "role": "Entry Level Hardware Developer"
-    },
-    {
-      "company": "IBM",
-      "role": "Qubit Characterization Engineer"
-    },
-    {
-      "company": "IBM",
-      "role": "Entry Level Back End Developer"
     }
   ]
 }
