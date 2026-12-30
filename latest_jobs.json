@@ -1,6 +1,10 @@
 {
-  "updated_utc": "2026-12-30T08:40:45.538881+00:00",
+  "updated_utc": "2026-12-30T16:35:07.497141+00:00",
   "jobs": [
+    {
+      "company": "Qualcomm",
+      "role": "SoC Power Design Engineer - ASICS Engineering"
+    },
     {
       "company": "SpaceX",
       "role": "Embedded Software Engineer - Wireless, Starlink"
@@ -36,10 +40,6 @@
     {
       "company": "IBM",
       "role": "IT Lab Technician Apprentice"
-    },
-    {
-      "company": "IBM",
-      "role": "Entry Level Hardware Developer"
     }
   ]
 }
