@@ -1,6 +1,14 @@
 {
-  "updated_utc": "2026-12-31T18:06:05.373618+00:00",
+  "updated_utc": "2026-12-31T23:29:55.284135+00:00",
   "jobs": [
+    {
+      "company": "TikTok",
+      "role": "Product Manager - AI Agents & Creator Matchmaking"
+    },
+    {
+      "company": "Amazon",
+      "role": "Cloud Hardware Development Engineer \u2013 Early Career"
+    },
     {
       "company": "Google",
       "role": "Silicon Digital Design Engineer"
@@ -32,14 +40,6 @@
     {
       "company": "IBM",
       "role": "Entry Level Hardware Developer"
-    },
-    {
-      "company": "IBM",
-      "role": "Quantum Demonstration Experimentalist"
-    },
-    {
-      "company": "IBM",
-      "role": "Quantum Algorithm Engineer"
     }
   ]
 }
